@@ -1,8 +1,8 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
-  "title": "PRP Browser 1.1",
-  "releaseNotes": "Adds automatic update checks and notifications. Open the release page to download the APK. You must approve installation on Android.",
+  "versionCode": 99,
+  "versionName": "1.2.97",
+  "title": "PRP Browser 1.2.97",
+  "releaseNotes": "Automated update. Download and install the signed APK; Android may ask you to approve installation.",
   "apkUrl": "https://github.com/prabeeshthottunkal93-crypto/prp-browser-updates/releases/latest/download/PRP-Browser.apk",
   "releasePage": "https://github.com/prabeeshthottunkal93-crypto/prp-browser-updates/releases"
 }
