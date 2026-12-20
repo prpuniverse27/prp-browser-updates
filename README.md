@@ -4,7 +4,7 @@ This public repository contains only update metadata and release downloads for P
 
 ## Update feed
 
-`https://raw.githubusercontent.com/prabeeshthottunkal93-crypto/prp-browser-updates/main/update.json`
+`https://raw.githubusercontent.com/prpuniverse27/prp-browser-updates/main/update.json`
 
 When publishing a new version:
 1. Build and test the APK from the private source repository.
